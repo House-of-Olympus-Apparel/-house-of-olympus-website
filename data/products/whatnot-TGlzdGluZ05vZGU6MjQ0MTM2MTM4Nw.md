@@ -1,6 +1,6 @@
 ---
 name: "Trinity Ranch Genuine Hair-On Cowhide Tooled Collection Crossbody"
-price: 70
+price: 65
 quantity: 1
 category: "Handbags"
 description: >-

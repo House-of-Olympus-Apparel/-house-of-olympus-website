@@ -1,6 +1,6 @@
 ---
 name: "Wrangler Genuine Hair-On Cowhide Wallet/Crossbody - Coffee"
-price: 45
+price: 40
 quantity: 1
 category: "Handbags"
 description: >-

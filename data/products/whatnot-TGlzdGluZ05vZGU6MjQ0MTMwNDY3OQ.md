@@ -1,6 +1,6 @@
 ---
 name: "Wrangler Denim Patchwork North South Mini Bag/Crossbody - Brown"
-price: 25
+price: 22
 quantity: 1
 category: "Handbags"
 description: >-

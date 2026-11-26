@@ -1,6 +1,6 @@
 ---
 name: "RARE!! Lululemon Scuba Hoodie Vest —Hiver 2013"
-price: 65
+price: 45
 quantity: 1
 category: "Thrifted Women's"
 description: >-

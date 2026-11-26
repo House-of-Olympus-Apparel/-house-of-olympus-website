@@ -1,6 +1,6 @@
 ---
 name: "Montana West Genuine Leather Hair-On Collection Fringe Crossbody"
-price: 65
+price: 50
 quantity: 1
 category: "Handbags"
 description: >-

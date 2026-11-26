@@ -1,6 +1,6 @@
 ---
 name: "Wrangler Leopard Print Concealed Carry Tote/Crossbody"
-price: 70
+price: 60
 quantity: 1
 category: "Handbags"
 description: >-

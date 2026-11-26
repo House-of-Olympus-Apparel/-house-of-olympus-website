@@ -1,6 +1,6 @@
 ---
 name: "Wrangler Genuine Cowhide Top Handle Fringe Crossbody - Tan"
-price: 80
+price: 62
 quantity: 1
 category: "Handbags"
 description: >-

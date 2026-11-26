@@ -1,6 +1,6 @@
 ---
 name: "Montana West Genuine Leather Tooled Fringe Crossbody - Black"
-price: 55
+price: 50
 quantity: 1
 category: "Handbags"
 description: >-

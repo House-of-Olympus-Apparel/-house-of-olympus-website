@@ -1,6 +1,6 @@
 ---
 name: "Wrangler Denim Patchwork Wallet - Brown"
-price: 25
+price: 22
 quantity: 1
 category: "Handbags"
 description: >-

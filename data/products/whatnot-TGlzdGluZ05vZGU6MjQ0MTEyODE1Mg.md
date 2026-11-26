@@ -1,6 +1,6 @@
 ---
 name: "Montana West Western Horse Charm Satchel Crossbody Bag - Black"
-price: 67
+price: 60
 quantity: 1
 category: "Handbags"
 description: >-

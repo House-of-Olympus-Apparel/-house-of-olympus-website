@@ -1,6 +1,6 @@
 ---
 name: "Wrangler Whipstitch Collection Mini Satchel/Crossbody Bag - Green"
-price: 40
+price: 35
 quantity: 1
 category: "Handbags"
 description: >-

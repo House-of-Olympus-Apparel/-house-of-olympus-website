@@ -1,6 +1,6 @@
 ---
 name: "🌸 RISING INTERNATIONAL – ARTISAN BOHO PATCHWORK HOBO BAG"
-price: 18
+price: 20
 quantity: 1
 category: "Handbags"
 description: "Condition details available on request. Please contact us for detailed item information. Stock and availability must be confirmed before purchase."

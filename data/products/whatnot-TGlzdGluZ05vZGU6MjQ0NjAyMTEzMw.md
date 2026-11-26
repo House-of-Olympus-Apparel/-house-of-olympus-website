@@ -1,6 +1,6 @@
 ---
 name: "🤍 ZENANA Ivory Croc-Embossed Handbag"
-price: 28
+price: 25
 quantity: 1
 category: "Handbags"
 description: >-
